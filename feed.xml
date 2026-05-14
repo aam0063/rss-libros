@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    
+    <channel>
+        
+        <title>Libros de Ciencia Ficción y Fantasía</title>
+        
+        <link>https://ejemplo-libros.com</link>
+        
+        <description>Recomendaciones de libros de ciencia ficción y fantasía.</description>
+        
+        <language>es-es</language>
+        
+        <lastBuildDate>14 May 2024 12:00:00 GMT</lastBuildDate>
+        
+        <atom:link href="https://raw.githubusercontent.com/aam0063/rss-libros/main/feed.xml" rel="self" type="application/rss+xml" />
+        
+        <!-- ITEM 1 -->
+        <item>
+            <title>Dune</title>
+            <description>Una historia épica en el planeta Arrakis.</description>
+            <link>https://es.wikipedia.org/wiki/Dune</link>
+            <pubDate>14 May 2024 10:00:00 GMT</pubDate>
+            <author>frank@libros.com (Frank Herbert)</author>
+            <category>Ciencia ficción</category>
+            <guid isPermaLink="false">dune-001</guid>
+        </item>
+        
+        <!-- ITEM 2 -->
+        <item>
+            <title>Neuromante</title>
+            <description>Novela clave del género ciberpunk.</description>
+            <link>https://es.wikipedia.org/wiki/Neuromante</link>
+            <pubDate>13 May 2024 10:00:00 GMT</pubDate>
+            <author>gibson@libros.com (William Gibson)</author>
+            <category>Ciberpunk</category>
+            <guid isPermaLink="false">neuromante-002</guid>
+        </item>
+        
+        <!-- ITEM 3 -->
+        <item>
+            <title>El Hobbit</title>
+            <description>La aventura de Bilbo Bolsón en la Tierra Media.</description>
+            <link>https://es.wikipedia.org/wiki/El_Hobbit</link>
+            <pubDate>12 May 2024 10:00:00 GMT</pubDate>
+            <author>tolkien@libros.com (J.R.R. Tolkien)</author>
+            <category>Fantasía</category>
+            <guid isPermaLink="false">hobbit-003</guid>
+        </item>
+        
+        <!-- ITEM 4 -->
+        <item>
+            <title>Fundación</title>
+            <description>El futuro de la galaxia según Isaac Asimov.</description>
+            <link>https://es.wikipedia.org/wiki/Fundaci%C3%B3n_(novela)</link>
+            <pubDate>11 May 2024 10:00:00 GMT</pubDate>
+            <author>asimov@libros.com (Isaac Asimov)</author>
+            <category>Ciencia ficción</category>
+            <guid isPermaLink="false">fundacion-004</guid>
+        </item>
+        
+        <!-- ITEM 5 -->
+        <item>
+            <title>Juego de Tronos</title>
+            <description>Intrigas, guerras y dragones en Poniente.</description>
+            <link>https://es.wikipedia.org/wiki/Juego_de_tronos</link>
+            <pubDate>10 May 2024 10:00:00 GMT</pubDate>
+            <author>martin@libros.com (George R. R. Martin)</author>
+            <category>Fantasía</category>
+            <guid isPermaLink="false">got-005</guid>
+        </item>
+        
+    </channel>
+    
+</rss>
